@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ductless Mini Split Experts - Port Orange, FL | Your Local HVAC Solution</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PZJGBZXWSD"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-PZJGBZXWSD');
+    </script>
+    <style>
+        :root {
+            --primary-purple: #1a0033;
+            --secondary-yellow: #FFD700;
+            --accent-red: #B22222; /* Deep Red */
+            --text-white: #FFFFFF;
+            --text-dark: #333333;
+            --light-gray: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--text-white);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--primary-purple);
+            color: var(--text-white);
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: var(--secondary-yellow);
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: var(--text-white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary-yellow);
+        }
+
+        /* Mobile Menu */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .menu-toggle .bar {
+            height: 3px;
+            width: 25px;
+            background-color: var(--text-white);
+            margin: 4px 0;
+            transition: 0.4s;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background-color: var(--primary-purple);
+                position: absolute;
+                top: 60px;
+                left: 0;
+                padding: 20px 0;
+                text-align: center;
+            }
+
+            nav ul.active {
+                display: flex;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 0, 51, 0.8), rgba(26, 0, 51, 0.8)), url('https://via.placeholder.com/1920x1080/1a0033/FFD700?text=Ductless+Mini+Split+Hero') no-repeat center center/cover;
+            color: var(--text-white);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 60px; /* To account for fixed header */
+        }
+
+        .hero-content h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            color: var(--secondary-yellow);
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero-content p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-red);
+            color: var(--text-white);
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #CC3333; /* Slightly lighter red on hover */
+            transform: translateY(-2px);
+        }
+
+        /* Floating CTA */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--accent-red);
+            color: var(--text-white);
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            text-decoration: none;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .floating-cta:hover {
+            background-color: #CC3333;
+            transform: scale(1.05);
+        }
+
+        .floating-cta i {
+            margin-right: 10px;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+            background-color: var(--light-gray);
+            border-bottom: 1px solid #ddd;
+        }
+
+        section:nth-of-type(even) {
+            background-color: var(--text-white);
+        }
+
+        h2 {
+            font-size: 2.5em;
+            color: var(--primary-purple);
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-yellow);
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            bottom: -10px;
+        }
+
+        .text-block {
+            margin-bottom: 30px;
+            text-align: justify;
+        }
+
+        .text-block h3 {
+            font-size: 1.8em;
+            color: var(--primary-purple);
+            margin-bottom: 15px;
+        }
+
+        .text-block p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            line-height: 1.7;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-item {
+            background-color: var(--text-white);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .service-item i {
+            font-size: 3em;
+            color: var(--secondary-yellow);
+            margin-bottom: 20px;
+        }
+
+        .service-item h3 {
+            font-size: 1.4em;
+            color: var(--primary-purple);
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            font-size: 0.95em;
+            color: var(--text-dark);
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--primary-purple);
+            color: var(--text-white);
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .testimonials h2 {
+            color: var(--secondary-yellow);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-item {
+            background-color: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 8px;
+            font-style: italic;
+            position: relative;
+        }
+
+        .testimonial-item p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-item .author {
+            font-weight: 600;
+            font-style: normal;
+            color: var(--secondary-yellow);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background-color: var(--secondary-yellow);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .cta-section h2 {
+            color: var(--primary-purple);
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            color: var(--text-dark);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-purple);
+            color: var(--text-white);
+            padding: 40px 0;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        footer .social-links a {
+            color: var(--text-white);
+            font-size: 1.5em;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-links a:hover {
+            color: var(--secondary-yellow);
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 992px) {
+            .hero-content h1 {
+                font-size: 2.8em;
+            }
+
+            .hero-content p {
+                font-size: 1.1em;
+            }
+
+            h2 {
+                font-size: 2em;
+            }
+
+            .text-block h3 {
+                font-size: 1.5em;
+            }
+
+            .service-item {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-content h1 {
+                font-size: 2.2em;
+            }
+
+            .hero-content p {
+                font-size: 1em;
+            }
+
+            .btn {
+                padding: 12px 25px;
+                font-size: 0.9em;
+            }
+
+            .floating-cta {
+                font-size: 1em;
+                padding: 12px 15px;
+                bottom: 15px;
+                right: 15px;
+            }
+
+            nav ul.active {
+                top: 50px;
+            }
+
+            header {
+                padding: 10px 0;
+            }
+
+            .logo {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Port Orange Mini Splits</a>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Floating CTA -->
+    <a href="tel:8889189104" class="floating-cta">
+        <i class="fas fa-phone-alt"></i> (888) 918-9104
+    </a>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Your Premier Ductless Mini Split Experts in Port Orange, FL</h1>
+            <p>Experience unparalleled comfort and efficiency with our top-rated ductless mini split installation, repair, and maintenance services across Port Orange, Florida, and surrounding Volusia County zip codes (32127, 32128, 32129).</p>
+            <a href="#contact" class="btn">Get Your Free Estimate Today!</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about">
+        <div class="container">
+            <h2>About Our Port Orange Ductless Mini Split Company</h2>
+            <div class="text-block">
+                <p>Welcome to Port Orange Mini Splits, your trusted local partner for all ductless HVAC solutions. Serving the vibrant community of Port Orange, FL, and its neighboring areas, we specialize exclusively in ductless mini split systems. Our mission is to provide superior comfort, energy efficiency, and indoor air quality through expert installation, meticulous repair, and proactive maintenance services. We understand the unique climate challenges of Florida and offer tailored solutions that ensure your home or business remains cool and comfortable year-round.</p>
+                <p>Our team comprises highly trained, certified, and experienced HVAC technicians who are passionate about delivering exceptional service. We pride ourselves on our professionalism, transparent pricing, and unwavering commitment to customer satisfaction. From the initial consultation to post-installation support, we strive to make your experience seamless and stress-free. We are deeply rooted in the Port Orange community, dedicated to enhancing the living and working environments of our neighbors with reliable and efficient ductless technology.</p>
+                <p>At Port Orange Mini Splits, we believe in building lasting relationships with our clients based on trust and quality workmanship. We stay abreast of the latest advancements in ductless technology to offer you the most innovative and energy-efficient solutions available. Whether you're looking to install a new multi-zone system, need urgent repairs, or require routine maintenance, our experts are here to provide prompt, efficient, and effective service. Choose us for a comfortable, healthier, and more energy-efficient indoor environment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2>Comprehensive Ductless Mini Split Services in Port Orange</h2>
+            <div class="text-block">
+                <p>At Port Orange Mini Splits, we offer a full spectrum of services designed to keep your ductless system running flawlessly. Our expertise covers every aspect of mini split technology, ensuring optimal performance and longevity for your investment. We are the go-to experts for ductless mini split installation, repair, and maintenance in Port Orange, FL, and surrounding areas including zip codes 32127, 32128, and 32129. Our commitment to excellence means you receive reliable, efficient, and cost-effective HVAC solutions tailored to your specific needs.</p>
+                <p>Beyond standard services, we also provide specialized solutions to address unique challenges and enhance your system's efficiency and your home's comfort. Our technicians are equipped with advanced tools and knowledge to handle complex issues, ensuring a holistic approach to your indoor climate control. We prioritize your comfort and satisfaction, offering transparent communication and honest recommendations every step of the way.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-item">
+                    <i class="fas fa-snowflake"></i>
+                    <h3>Ductless Mini Split Installation</h3>
+                    <p>Expert installation of single and multi-zone ductless mini split systems for homes and businesses in Port Orange, ensuring optimal placement and efficiency.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-wrench"></i>
+                    <h3>Ductless Mini Split Repair</h3>
+                    <p>Fast and reliable diagnostics and repair for all major brands of ductless mini splits, restoring your comfort quickly.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-clipboard-check"></i>
+                    <h3>Preventative Maintenance Plans</h3>
+                    <p>Tailored maintenance programs to extend the life of your system, improve efficiency, and prevent costly breakdowns.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-wind"></i>
+                    <h3>Indoor Air Quality Solutions</h3>
+                    <p>Enhancing your home's air quality through filtration, purification, and humidity control integrated with your mini split.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-thermometer-half"></i>
+                    <h3>Thermostat Repair & Replacement</h3>
+                    <p>Servicing and upgrading smart and traditional thermostats for precise temperature control and energy savings.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-faucet-drip"></i>
+                    <h3>Leak Detection & Repair</h3>
+                    <p>Specialized services to accurately detect and repair refrigerant or condensate leaks, preventing system damage and inefficiency.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-volume-mute"></i>
+                    <h3>Noise Reduction Solutions</h3>
+                    <p>Addressing and mitigating unusual noises from your mini split unit to ensure quiet operation and peace of mind.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-house-chimney"></i>
+                    <h3>Insulation Assessment & Improvement</h3>
+                    <p>Evaluating your home's insulation to maximize the efficiency of your ductless system and reduce energy waste.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-fire"></i>
+                    <h3>Heating System Repair (Mini Split Heat Pumps)</h3>
+                    <p>Comprehensive repair services for the heating function of your ductless mini split heat pump systems.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-fan"></i>
+                    <h3>Blower Motor Service</h3>
+                    <p>Repair, replacement, and cleaning of blower motors to ensure proper airflow and system performance.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-filter"></i>
+                    <h3>Air Filter Replacement & Cleaning</h3>
+                    <p>Regular replacement and cleaning of air filters for improved air quality and system efficiency.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-water"></i>
+                    <h3>Condensate Drain Line Cleaning</h3>
+                    <p>Preventing clogs and water damage by regularly cleaning and flushing your mini split's condensate drain line.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Electrical Component Checks</h3>
+                    <p>Thorough inspection and repair of all electrical connections and components for safe and reliable operation.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-gas-pump"></i>
+                    <h3>Refrigerant Recharging</h3>
+                    <p>Accurate assessment and recharging of refrigerant levels to ensure optimal cooling performance.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-expand"></i>
+                    <h3>Expansion Tank Installation & Service</h3>
+                    <p>Installation and maintenance of expansion tanks for hydronic heating systems often paired with mini splits.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Emergency Ductless Repair</h3>
+                    <p>Around-the-clock emergency services for unexpected mini split breakdowns, ensuring your comfort is quickly restored.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-handshake"></i>
+                    <h3>System Upgrades & Replacements</h3>
+                    <p>Guidance and installation for upgrading older mini split systems to newer, more efficient models.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Energy Efficiency Consultations</h3>
+                    <p>Personalized advice on maximizing your mini split's energy efficiency and reducing utility costs.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-bug"></i>
+                    <h3>Pest Control for HVAC Units</h3>
+                    <p>Solutions to prevent pests from damaging your outdoor mini split unit and compromising its operation.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>Warranty & Post-Installation Support</h3>
+                    <p>Assistance with manufacturer warranties and ongoing support to ensure your long-term satisfaction.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Port Orange Mini Splits?</h2>
+            <div class="text-block">
+                <h3>Local Expertise, Unmatched Service</h3>
+                <p>Choosing the right HVAC provider in Port Orange, FL, is crucial for your comfort and peace of mind. At Port Orange Mini Splits, we are not just another service company; we are your neighbors, deeply familiar with the specific climate demands and community needs of Volusia County, including zip codes 32127, 32128, and 32129. Our local focus means we provide rapid response times and solutions perfectly adapted to the Florida heat and humidity. We understand that a malfunctioning AC unit isn't just an inconvenience; it's a disruption to your daily life, which is why our professional, expert technicians are always ready to deliver prompt and effective service.</p>
+
+                <h3>Professional, Expert Technicians You Can Trust</h3>
+                <p>Our team is the backbone of our success. Every technician at Port Orange Mini Splits is rigorously trained, NATE-certified, and possesses extensive experience in all aspects of ductless mini split systems. We invest in continuous education to ensure our team is always up-to-date with the latest industry standards and technological advancements. When our technicians arrive at your home or business, you can expect professionalism, courtesy, and a thorough understanding of your HVAC needs. We conduct detailed diagnostics, explain issues clearly, and offer transparent, upfront pricing before any work begins. Your trust is our highest priority, and we earn it through honest work and exceptional results.</p>
+
+                <h3>24/7 Emergency Service: We're Always Here for You</h3>
+                <p>HVAC emergencies don't adhere to business hours, and neither do we. Port Orange Mini Splits offers reliable 24/7 emergency ductless mini split repair services throughout Port Orange and the surrounding areas. Whether it's a sudden breakdown in the middle of the night or on a scorching weekend, our emergency response team is just a phone call away. We understand the urgency of restoring your comfort, and our technicians are equipped to handle critical repairs swiftly and efficiently, minimizing downtime and discomfort for your family or business.</p>
+
+                <h3>Unwavering Commitment to Customer Satisfaction</h3>
+                <p>Our reputation is built on the satisfaction of our customers. We are committed to exceeding your expectations with every service call. From the moment you contact us for a free estimate to the completion of your project, we ensure a smooth, professional, and positive experience. We stand behind our work with robust warranties and a dedication to resolving any concerns promptly. Your comfort and happiness are our ultimate goals, and we strive to achieve them through superior workmanship and attentive customer care.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="reviews">
+        <div class="container">
+            <h2>Real Reviews from Satisfied Customers</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-item">
+                    <p>"Port Orange Mini Splits installed a multi-zone system in our home, and the difference is incredible! The technicians were professional, clean, and finished the job ahead of schedule. Our energy bills have dropped significantly. Highly recommend!"</p>
+                    <div class="author">- Sarah L., Port Orange, FL (32127)</div>
+                </div>
+                <div class="testimonial-item">
+                    <p>"When our mini split stopped cooling on a Sunday, we called Port Orange Mini Splits. Their 24/7 emergency service was a lifesaver! They arrived quickly, diagnosed the issue, and had us cool again in no time. Fantastic service!"</p>
+                    <div class="author">- Mark T., New Smyrna Beach, FL (near 32128)</div>
+                </div>
+                <div class="testimonial-item">
+                    <p>"We had a persistent leak, and other companies couldn't figure it out. The experts at Port Orange Mini Splits used their specialized leak detection tools and fixed it perfectly. True professionals who know their stuff."</p>
+                    <div class="author">- Emily R., Daytona Beach, FL (near 32129)</div>
+                </div>
+                <div class="testimonial-item">
+                    <p>"Excellent maintenance service! They were thorough, explained everything, and gave us great tips for keeping our system efficient. It's clear they care about their customers."</p>
+                    <div class="author">- David P., Port Orange, FL (32127)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Ready for Superior Comfort? Get Your Free Estimate!</h2>
+            <p>Don't let the Florida heat get to you. Contact Port Orange Mini Splits today for a no-obligation, free estimate on new installations, repairs, or maintenance plans. Our friendly team is ready to answer all your questions and provide the best ductless HVAC solutions in Port Orange, FL.</p>
+            <a href="tel:8889189104" class="btn">Call Us Now: (888) 918-9104</a>
+            <p style="margin-top: 20px; font-size: 1em; color: var(--primary-purple);">Or fill out our online form for a quick response!</p>
+            <!-- A simple placeholder for a form, in a real scenario this would be a full form -->
+            <div style="background-color: var(--text-white); padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); max-width: 600px; margin: 30px auto;">
+                <h3 style="color: var(--primary-purple); margin-bottom: 20px;">Request Your Free Estimate</h3>
+                <form action="#" method="POST">
+                    <input type="text" placeholder="Your Name" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Montserrat', sans-serif;">
+                    <input type="email" placeholder="Your Email" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Montserrat', sans-serif;">
+                    <input type="tel" placeholder="Your Phone (e.g., 888-918-9104)" style="width: 100%; padding: 12px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Montserrat', sans-serif;">
+                    <textarea placeholder="Tell us about your HVAC needs..." rows="5" style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ddd; border-radius: 5px; font-family: 'Montserrat', sans-serif; resize: vertical;"></textarea>
+                    <button type="submit" class="btn" style="width: 100%;">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Port Orange Mini Splits. All rights reserved. Serving Port Orange, FL (32127, 32128, 32129) and Volusia County.</p>
+            <p>Proudly providing expert ductless mini split installation, repair, and maintenance.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Port Orange Mini Splits",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Main St",
+        "addressLocality": "Port Orange",
+        "addressRegion": "FL",
+        "postalCode": "32127",
+        "addressCountry": "US"
+      },
+      "telephone": "+18889189104",
+      "url": "https://www.portorangeminisplits.com",
+      "image": "https://www.portorangeminisplits.com/images/logo.png",
+      "priceRange": "$$",
+      "hasMap": "https://www.google.com/maps/place/Port+Orange,+FL/",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 29.1058,
+        "longitude": -80.9928
+      },
+      "servesCuisine": "HVAC Services",
+      "areaServed": [
+        {
+          "@type": "State",
+          "name": "Florida"
+        },
+        {
+          "@type": "City",
+          "name": "Port Orange"
+        },
+        {
+          "@type": "PostalCode",
+          "name": "32127"
+        },
+        {
+          "@type": "PostalCode",
+          "name": "32128"
+        },
+        {
+          "@type": "PostalCode",
+          "name": "32129"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "185"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Sarah L."
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5"
+          },
+          "reviewBody": "Port Orange Mini Splits installed a multi-zone system in our home, and the difference is incredible! The technicians were professional, clean, and finished the job ahead of schedule. Our energy bills have dropped significantly. Highly recommend!"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Mark T."
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5"
+          },
+          "reviewBody": "When our mini split stopped cooling on a Sunday, we called Port Orange Mini Splits. Their 24/7 emergency service was a lifesaver! They arrived quickly, diagnosed the issue, and had us cool again in no time. Fantastic service!"
+        }
+      ]
+    }
+    </script>
+
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            var navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+                // Close mobile menu after clicking a link
+                var navMenu = document.getElementById('nav-menu');
+                if (navMenu.classList.contains('active')) {
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+
